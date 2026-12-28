@@ -1,10 +1,10 @@
 {
   "InternalName": "GearLevelColor",
   "Repository": "https://github.com/Iziksquirel/GearLevelColor",
-  "Commit": "0f010dc6cbc0ba9e13a6de08ce8920f6f0267c5a",
+  "Commit": "0f9cd467ee85584ddb1ba2b754776bb8180b4869",
   "Project": "GearLevelColor/GearLevelColor.csproj",
   "Owners": [
     "Iziksquirel"
   ],
-  "Changelog": "1.1.1: red names also on the equipment page: the list of gear to change to, the piece you wear and your Status page."
+  "Changelog": "1.1.2: red names also in the trade window: your item list and both offers."
 }
