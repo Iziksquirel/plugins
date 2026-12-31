@@ -1,10 +1,10 @@
 {
   "InternalName": "SkillVoiceCallouts",
   "Repository": "https://github.com/HaseoSora/ChaosGate",
-  "Commit": "bdde565b57303754ac5b93377ba4a3a1a2b6c405",
+  "Commit": "e27135d87fd80404098dd0469cec884b69bb3630",
   "Project": "examples/SkillVoiceCallouts/SkillVoiceCallouts.csproj",
   "Owners": [
     "HaseoSora"
   ],
-  "Changelog": "1.0.3: Add No Voice to every class and save each character's voice preferences independently. English and Japanese choices are saved separately; No Voice mutes that character in both languages. Existing class defaults, remote voices, global settings, and the verified lossless voice pack are unchanged."
+  "Changelog": "1.0.10 adds Epitaph 0.1.825a_1 support and experimental class-based party callouts. Save a random voice per teammate and language, override it or select No Voice. The existing voice pack still works."
 }
