@@ -1,10 +1,10 @@
 {
   "InternalName": "RootTownWeather",
   "Repository": "https://github.com/Iziksquirel/RootTownWeather",
-  "Commit": "2d8eae53a43c7a23a9c550cc71d976fff45da2ae",
+  "Commit": "e36b945bfff0ce932794ad4e9f2ac711dc443a06",
   "Project": "RootTownWeather/RootTownWeather.csproj",
   "Owners": [
     "Iziksquirel"
   ],
-  "Changelog": "1.1.9: New Year's fireworks go on for one more day: the last ones are at 9 PM ET on January 8. In Θ Dun Loireag the clouds no longer cut off the rings of the Chaos Gate while it is in use."
+  "Changelog": "1.1.10: day and night in the root towns last 1 hour each now, with 30 minutes of dusk and of dawn between them. There are new night weathers too, most of them over Σ Fort Ouph."
 }
