@@ -1,10 +1,10 @@
 {
   "InternalName": "RootTownWeather",
   "Repository": "https://github.com/Iziksquirel/RootTownWeather",
-  "Commit": "a61aea0befee5ca0cc4717e19fdf29a1a4a9d78c",
+  "Commit": "e5fa4d2e15ec6b5aff3741b9d02d3b0c17d0df5a",
   "Project": "RootTownWeather/RootTownWeather.csproj",
   "Owners": [
     "Iziksquirel"
   ],
-  "Changelog": "1.1.5: works with ChaosGate 0.8.46 while Inkwell is on. Before, the root towns had none of this addon's weather, night and fireworks then."
+  "Changelog": "1.1.6: no more sound of rain in Σ Fort Ouph, as it lies above the rain. It can still be heard in the towns where it rains on you."
 }
