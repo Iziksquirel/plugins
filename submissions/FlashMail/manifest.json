@@ -1,10 +1,10 @@
 {
   "InternalName": "FlashMail",
   "Repository": "https://github.com/Iziksquirel/FlashMail",
-  "Commit": "6b89b19e4caca61c89328bc94d984e27c4d21d3e",
+  "Commit": "7d5fbe3ea0baae29776ea44621e54ce8c4e666df",
   "Project": "FlashMail/FlashMail.csproj",
   "Owners": [
     "Iziksquirel"
   ],
-  "Changelog": "1.5.1: works with the game update of December 31, 2026."
+  "Changelog": "1.6.0: press Square while you read someone's Flash Mail to reply: the chat opens with them chosen."
 }
