@@ -1,10 +1,10 @@
 {
   "InternalName": "RootTownWeather",
   "Repository": "https://github.com/Iziksquirel/RootTownWeather",
-  "Commit": "1d8a379b8cebb5c5279ce6f3dd0c422bfa93a031",
+  "Commit": "2d8eae53a43c7a23a9c550cc71d976fff45da2ae",
   "Project": "RootTownWeather/RootTownWeather.csproj",
   "Owners": [
     "Iziksquirel"
   ],
-  "Changelog": "1.1.8: in the Christmas Δ Mac Anu the game's own snow no longer falls in front of its New Year's fireworks either."
+  "Changelog": "1.1.9: New Year's fireworks go on for one more day: the last ones are at 9 PM ET on January 8. In Θ Dun Loireag the clouds no longer cut off the rings of the Chaos Gate while it is in use."
 }
