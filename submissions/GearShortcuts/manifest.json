@@ -1,10 +1,10 @@
 {
   "InternalName": "GearShortcuts",
   "Repository": "https://github.com/Iziksquirel/GearShortcuts",
-  "Commit": "6bee48665a1d9573bafdab0477fb54256b0344ec",
+  "Commit": "d4c02c5332e7725d091de974b0160238cdab1aad",
   "Project": "GearShortcuts/GearShortcuts.csproj",
   "Owners": [
     "Iziksquirel"
   ],
-  "Changelog": "1.2.5: the gear you are wearing is now in green on the shortcut buttons on the game screen too.\n1.2.4: in the box in the Shortcuts menu, the gear you are wearing is now in green.\n1.2.3: fixes an error in the Shortcuts menu when a button with a long text had sets for more than ten other weapons."
+  "Changelog": "1.2.6: Custom HUD shows its own shortcuts on the game screen again. 1.2.5 had brought the game's back.\n1.2.5: the gear you are wearing is now in green on the shortcut buttons on the game screen too."
 }
