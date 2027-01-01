@@ -1,10 +1,10 @@
 {
   "InternalName": "RootTownWeather",
   "Repository": "https://github.com/Iziksquirel/RootTownWeather",
-  "Commit": "a9921b8db8518b51d86120001ca79dce1d71bd34",
+  "Commit": "1d8a379b8cebb5c5279ce6f3dd0c422bfa93a031",
   "Project": "RootTownWeather/RootTownWeather.csproj",
   "Owners": [
     "Iziksquirel"
   ],
-  "Changelog": "1.1.7: the weather in Δ Mac Anu is clear while the game has its New Year's fireworks there. After them the usual weather comes back."
+  "Changelog": "1.1.8: in the Christmas Δ Mac Anu the game's own snow no longer falls in front of its New Year's fireworks either."
 }
