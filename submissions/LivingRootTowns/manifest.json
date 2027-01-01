@@ -1,10 +1,10 @@
 {
   "InternalName": "LivingRootTowns",
   "Repository": "https://github.com/Iziksquirel/LivingRootTowns",
-  "Commit": "eb43caa0cc19461597eb13d74bfd6f3f86adbb17",
+  "Commit": "d4b082838402c99560bb735b988f199afd0132cf",
   "Project": "LivingRootTowns/LivingRootTowns.csproj",
   "Owners": [
     "Iziksquirel"
   ],
-  "Changelog": "1.8.0: A guest for New Year's: from 11 PM ET on December 31, Annual Grunty counts down to the fireworks in the Grunty pen of Lambda Carmina Gadelica. Talk to him! He stays until the last show on January 8."
+  "Changelog": "1.8.1: A guest for New Year's: from 11 PM ET on December 31, Annual Grunty counts down to the fireworks in the Grunty pen of Lambda Carmina Gadelica. Talk to him! He stays until the last show on January 8."
 }
