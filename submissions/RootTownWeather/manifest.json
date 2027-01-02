@@ -1,10 +1,10 @@
 {
   "InternalName": "RootTownWeather",
   "Repository": "https://github.com/Iziksquirel/RootTownWeather",
-  "Commit": "e36b945bfff0ce932794ad4e9f2ac711dc443a06",
+  "Commit": "6e24ba1d9e85587c192aa0f79ac11a64b3e037d5",
   "Project": "RootTownWeather/RootTownWeather.csproj",
   "Owners": [
     "Iziksquirel"
   ],
-  "Changelog": "1.1.10: day and night in the root towns last 1 hour each now, with 30 minutes of dusk and of dawn between them. There are new night weathers too, most of them over Σ Fort Ouph."
+  "Changelog": "1.1.11: a volume slider for the addon's own sounds (rain, thunder, bell, fireworks), in its settings and in the AddOns Menu."
 }
