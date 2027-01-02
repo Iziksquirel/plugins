@@ -1,10 +1,10 @@
 {
   "InternalName": "RootTownWeather",
   "Repository": "https://github.com/Iziksquirel/RootTownWeather",
-  "Commit": "6e24ba1d9e85587c192aa0f79ac11a64b3e037d5",
+  "Commit": "98afe4e62b104146e66a2b80c3ede3ba35626bbb",
   "Project": "RootTownWeather/RootTownWeather.csproj",
   "Owners": [
     "Iziksquirel"
   ],
-  "Changelog": "1.1.11: a volume slider for the addon's own sounds (rain, thunder, bell, fireworks), in its settings and in the AddOns Menu."
+  "Changelog": "1.1.12: in Δ Mac Anu the stars stay out during the game's own New Year's fireworks."
 }
